@@ -165,6 +165,9 @@
   "markOnlyThisOne": {
     "message": "Nur diese markieren"
   },
+  "fixEndStall": {
+    "message": "Hängenbleiben am Episodenende beheben"
+  },
   "maximizeOnDoubleClick": {
     "message": "Maximieren bei Doppelklick"
   },

@@ -165,6 +165,9 @@
   "markOnlyThisOne": {
     "message": "Ne marquez que celui-ci"
   },
+  "fixEndStall": {
+    "message": "Corriger le blocage de la lecture en fin d'épisode"
+  },
   "maximizeOnDoubleClick": {
     "message": "Agrandir lors d'un double-clic"
   },

@@ -165,6 +165,9 @@
   "markOnlyThisOne": {
     "message": "Marque apenas este"
   },
+  "fixEndStall": {
+    "message": "Corrigir a reprodução que trava no final do episódio"
+  },
   "maximizeOnDoubleClick": {
     "message": "Maximizar ao clicar duas vezes"
   },

@@ -165,6 +165,9 @@
   "markOnlyThisOne": {
     "message": "Mark only this one"
   },
+  "fixEndStall": {
+    "message": "Fix playback freezing at the end of an episode"
+  },
   "maximizeOnDoubleClick": {
     "message": "Maximize on double-click"
   },

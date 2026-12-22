@@ -71,6 +71,7 @@
         "lib/content_scripts/website/pages/watch/player/playback/playback.js",
         "lib/content_scripts/website/pages/watch/player/render/render.js",
         "lib/content_scripts/website/pages/watch/player/playback-rate/playback-rate.js",
+        "lib/content_scripts/website/pages/watch/player/end-stall-fix/end-stall-fix.js",
         "lib/content_scripts/website/pages/watch/player/shortcuts/shortcuts.js",
         "lib/content_scripts/website/pages/watch/player/skippers/skippers.js",
         "lib/content_scripts/website/pages/watch/player/player.js",
